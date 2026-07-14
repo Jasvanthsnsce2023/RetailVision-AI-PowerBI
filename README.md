@@ -1,22 +1,51 @@
-# 🛍️ RetailVision AI
+# 🛍️ RetailVision AI Dashboard
 
-RetailVision AI is an end-to-end Retail Analytics project built using Python, SQL, PostgreSQL, and Power BI.
+## 📌 Project Overview
 
-## Objective
+RetailVision AI is an interactive Power BI dashboard that analyzes retail sales, customer behavior, regional performance, and product profitability.
 
-The goal of this project is to analyze retail sales data, generate business insights, forecast future sales, segment customers, and build interactive dashboards for decision-making.
+## 🚀 Features
 
-## Technologies
+- Executive Sales Dashboard
+- Customer Analysis Dashboard
+- Product Performance Dashboard
+- Interactive slicers
+- Sales trend analysis
+- Regional sales map
+- Top customers and products analysis
 
-- Python
-- Pandas
-- NumPy
-- PostgreSQL
+## 🛠 Tools & Technologies
+
+- Microsoft Power BI
+- Power Query
+- DAX
 - SQL
-- Power BI
-- Git
-- GitHub
+- PostgreSQL
+- Python
+- Git & GitHub
 
-## Project Status
+## 📷 Dashboard Preview
 
-🚧 Phase 1 - Project Setup (In Progress)
+### Executive Sales Dashboard
+
+![Dashboard 1](dashboard1.png)
+
+### Customer Analysis Dashboard
+
+![Dashboard 2](dashboard2.png)
+
+### Product Performance Dashboard
+
+![Dashboard 3](dashboard3.png)
+
+## 📂 Files Included
+
+- RetailVision_AI_Dashboard.pbix
+- RetailVision_AI_Dashboard.pdf
+- README.md
+
+## 👨‍💻 Author
+
+**Jasvanth D**
+
+SNS College of Engineering
